@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-openai
+youtube-transcript-api
+openai
+faiss-cpu
+pandas
+numpy
+jupyter
